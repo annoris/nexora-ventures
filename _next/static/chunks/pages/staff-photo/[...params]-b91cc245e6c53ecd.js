@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[1478],{2493:(_,n,u)=>{"use strict";u.r(n),u.d(n,{__N_SSP:()=>s,default:()=>t});var s=!0;function t(){return null}},5748:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/nexora-ventures/staff-photo/[...params]",function(){return u(2493)}])}},_=>{_.O(0,[6593,636,8792],()=>_(_.s=5748)),_N_E=_.O()}]);
